@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mirza 👋
 
-<!--
-**mirza-mazumder-2001/mirza-mazumder-2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA (AI & Deep Learning) Student  
+🤖 Passionate about Machine Learning, NLP & Computer Vision  
+💻 Full-Stack Developer (MERN Stack)  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+- Machine Learning & Deep Learning  
+- Natural Language Processing (NLP)  
+- Computer Vision  
+- Python, Java, JavaScript  
+- MERN Stack (MongoDB, Express, React, Node.js)  
+
+---
+
+## 📌 Projects
+
+🔹 Voice-Enabled Notes App (IBM Watson)  
+🔹 Multi-Model Fake News Detection (BERT + ViT)  
+🔹 Plant eCommerce Website (MERN Stack)  
+🔹 Healthcare Management System (Java + MySQL)  
+🔹 Machine Learning Projects (Diabetes, Stroke, Insurance Prediction)  
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/mirza-hussain-mazumder-640995336/
+
+---
+
+⭐ Always learning and building AI-driven solutions
